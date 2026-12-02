@@ -1,30 +1,3 @@
-// class Solution {
-//     public int sumfunction(List<Integer> nums,int j,int sum,int count,int l)
-//     { 
-//         if(count==nums.size()-1) return sum;
-//         else{
-//          for(int i=j;i<l;i++) sum+=nums.get(i);
-//         if(sum<=0){ 
-//             j++;
-//             count++;
-//             return sumfunction(nums,j,sum,count,l);
-//         }
-//         }
-//         return 0;
-//     }
-//     public int minimumSumSubarray(List<Integer> nums, int l, int r) {
-//          int len=nums.size();
-//          int count=0;
-//         //Arrays.sort(nums);
-//         int sum=0;
-//         Collections.sort(nums);
-//         int j=0;
-//         //return (sum>0)? sum:-1;
-//         sum=sumfunction(nums,j,sum,count,l);
-//         return sum;
-//     }
-    
-// }
 class Solution {
     public int minimumSumSubarray(List<Integer> nums, int l, int r) {
         // Start recursion from index 0 with initial minSum set to Integer.MAX_VALUE
@@ -55,4 +28,3 @@ class Solution {
         return sumfunction(nums, start + 1, l, r, minSum);
     }
 }
-
