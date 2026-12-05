@@ -2,6 +2,9 @@ class Solution {
     public int candyDistribution(int numAdults, int numChildren) {
         int time=0;
         numChildren++;
+        int sum=numAdults+numChildren+1;
+        if(sum<=12) return 0;
+        else{
           while(numChildren>0){
            int tempadults=Math.min(4,numAdults);
             numAdults-=tempadults;
@@ -12,6 +15,6 @@ class Solution {
     
           }
         return time;
-        
+        }
     }
 }
